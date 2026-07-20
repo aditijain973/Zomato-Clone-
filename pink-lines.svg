@@ -1,0 +1,24 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<!-- LEFT TOP CURVE -->
+<path d="M-70 120
+C60 -30 240 10 210 120
+C180 230 70 250 120 420
+C170 580 90 700 -30 760" stroke="#F8C7D2" stroke-width="2" stroke-linecap="round"></path>
+
+<!-- TOP RIGHT CURVE -->
+<path d="M1220 -30
+C1180 90 1260 180 1330 250
+C1410 330 1460 450 1390 560
+C1320 680 1460 760 1400 900" stroke="#F8C7D2" stroke-width="2" stroke-linecap="round"></path>
+
+<!-- RIGHT SIDE LOOP -->
+<path d="M1600 430
+C1500 450 1410 530 1430 610
+C1450 700 1400 760 1460 820" stroke="#F8C7D2" stroke-width="2" stroke-linecap="round"></path>
+
+<!-- SMALL TOP LEFT LOOP -->
+<path d="M80 40
+C120 80 180 80 210 20" stroke="#F8C7D2" stroke-width="2" stroke-linecap="round"></path>
+
+</svg>
